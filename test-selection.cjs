@@ -15,8 +15,18 @@ const path = require("node:path");
       });
     }
     await page.goto(process.argv[2] || "https://game.test/");
-    await page.tap("#archive");
-    await page.locator(".days button").nth(1).tap();
+    await page.getByRole("button",{name:"Switch puzzle"}).tap();
+    const choices = page.locator(".choices button");
+    assert.equal(await choices.count(),30);
+    const rows = await choices.evaluateAll(nodes=>nodes.map(b=>b.offsetTop));
+    assert.equal(new Set(rows).size,5);
+    assert.equal(await page.textContent(".choices [aria-current]"),"1");
+    await choices.last().tap();
+    await page.tap("#switch");
+    await page.tap("#next");
+    assert.equal(await page.textContent("#label"),"Puzzle 1 of 30");
+    await page.tap("#switch");
+    await choices.nth(1).tap();
     const tiles = page.locator(".tile");
     const correct = [41,47,46,45,40,33,32,39,38,44];
     const wrong = [...correct.slice(0,-1),37]; // E from DUNE
@@ -41,6 +51,11 @@ const path = require("node:path");
     assert.equal(await page.locator(".solved").count(),10);
     for (const i of [43,42,36,37,37]) await tiles.nth(i).tap();
     assert.equal(await page.locator(".solved").count(),14);
+    await page.reload();
+    await page.waitForSelector(".solved");
+    assert.equal(await page.textContent("#label"),"Puzzle 2 of 30");
+    assert.equal(await page.locator(".solved").count(),14);
+    console.log("Passed switching, wraparound and resume");
     console.log("Passed wrong and correct paths by tap and drag");
   } finally { await browser.close(); }
 })();

@@ -16,10 +16,11 @@ routes.setAttribute("viewBox","0 0 600 800");
 routes.setAttribute("aria-hidden","true");
 grid.append(routes);
 
-let puzzles, today, number, puzzle, answers, state;
+let puzzles, number, puzzle, answers, state;
 let selection = [], gesture, timeout, winTimer;
 const key = n => "wildwords-v1-" + n;
 const memory = {};
+const lastPuzzle = "wildwords-v1-last";
 function read(n) {
   try { return JSON.parse(localStorage.getItem(key(n))) || memory[n]; }
   catch { return memory[n]; }
@@ -40,13 +41,14 @@ function load(n) {
   dialog.close();
   clearTimeout(winTimer);
   number = n;
+  try { localStorage.setItem(lastPuzzle, String(n)); } catch {}
   puzzle = puzzles[n];
   answers = puzzle.paths.map(word);
   state = read(n) || {found:[], bonus:[], energy:3, hint:null, used:0, moves:[]};
   selection = [];
   gesture = null;
   silence();
-  $("#label").textContent = (n === today ? "Daily trail" : "Trail") + " · " + String(n+1).padStart(2,"0");
+  $("#label").textContent = `Puzzle ${n+1} of ${puzzles.length}`;
   $("#clue").textContent = puzzle.clue;
   $("#clue").classList.toggle("long",puzzle.clue.length>15);
   tiles.forEach((tile,i) => tile.firstChild.textContent = puzzle.board[i].toUpperCase());
@@ -205,6 +207,7 @@ dialog.onclick = e => {
 };
 $("#rules").onclick = () => {
   modal("How to play",`
+    <p>Play at your own pace. Use the arrows to switch puzzles and pick up where you left off.</p>
     <p>Find words linked by the clue in the landscape. Together they use every letter once.</p>
     <p><b>Drag</b> through neighbouring letters in any direction, including diagonally. Lift to submit.</p>
     <p>Or <b>tap</b> letters, then tap the last one again or press Submit. Go back one tile to undo.</p>
@@ -249,23 +252,36 @@ $("#words").onclick = () => {
     '<p>Hints available · '+Math.floor(state.energy/3)+'</p>');
 };
 const solved = n => read(n)?.found.length===puzzles[n].paths.length;
-$("#archive").onclick = () => {
+function nextPuzzle() {
+  for (let offset=1; offset<puzzles.length; offset++) {
+    const n = (number+offset)%puzzles.length;
+    if (!solved(n)) return n;
+  }
+}
+$("#switch").onclick = () => {
   if (!puzzle) return;
-  modal("Choose a trail",'<p>A new trail each day in a 31-puzzle rotation. Gold marks today. Green marks completed trails.</p><div class="days"></div><button class="primary">Play today’s trail</button>');
+  const next = nextPuzzle();
+  modal("Switch puzzle",`
+    <p>Choose any puzzle. Gold outlines your current puzzle. Green marks completed puzzles.</p>
+    <div class="choices"></div>
+    ${next===undefined ? "" : '<button class="primary" id="next">Next puzzle</button>'}`);
   puzzles.forEach((p,n) => {
     const b = document.createElement("button");
-    b.textContent=n+1;
-    b.className=(solved(n)?"played ":"")+(n===today?"today":"");
-    b.title=p.clue;
-    b.onclick=()=>load(n);
-    $(".days").append(b);
+    const done = solved(n);
+    b.textContent = n+1;
+    b.classList.toggle("played",done);
+    if (n===number) b.setAttribute("aria-current","true");
+    b.title = p.clue;
+    b.setAttribute("aria-label",`Puzzle ${n+1}, ${p.clue}${done?", complete":""}`);
+    b.onclick = () => n===number ? dialog.close() : load(n);
+    $(".choices").append(b);
   });
-  $(".primary").onclick=()=>load(today);
+  if ($("#next")) $("#next").onclick=()=>load(next);
 };
 $("#record").onclick = () => {
   if (!puzzle) return;
   const games = puzzles.map((_,n)=>read(n)).filter(Boolean);
-  modal("Your statistics",`<p><b>${puzzles.filter((_,n)=>solved(n)).length} of ${puzzles.length}</b> trails complete</p>
+  modal("Your statistics",`<p><b>${puzzles.filter((_,n)=>solved(n)).length} of ${puzzles.length}</b> puzzles complete</p>
     <p><b>${games.reduce((s,g)=>s+g.found.length,0)}</b> theme words found</p>
     <p><b>${games.reduce((s,g)=>s+g.bonus.length,0)}</b> bonus words found</p>
     <p><b>${games.reduce((s,g)=>s+g.used,0)}</b> hints used</p>
@@ -274,9 +290,10 @@ $("#record").onclick = () => {
 function results() {
   const score = "Wildwords #"+(number+1)+" · "+puzzle.clue+"\n"+state.moves.join("")+
     "\n"+state.used+" hints · "+state.bonus.length+" bonus words";
-  const next = puzzles.map((_,i)=>(number+i+1)%puzzles.length).find(n=>!solved(n));
-  modal("Trail complete!",'<div class="share"></div><button id="share" class="primary">Share results</button>'+
-      (next===undefined?'<p>You’ve completed every trail!</p>':'<button id="next">Next trail</button>'));
+  const next = nextPuzzle();
+  modal("Puzzle complete!",'<div class="share"></div>'+
+      (next===undefined?'<p>You’ve completed every puzzle!</p>':'<button class="primary" id="next">Next puzzle</button>')+
+      '<button id="share">Share results</button>');
   $(".share").textContent=score;
   $("#share").onclick=async()=>{
     const text=score+"\n"+location.origin;
@@ -290,10 +307,9 @@ function results() {
 document.querySelectorAll("main button").forEach(b=>b.disabled=true);
 fetch("puzzles.json").then(r=>r.json()).then(data=>{
   puzzles=data;
-  const now=new Date();
-  const days=(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2026,11,23))/86400000;
-  today=((days%data.length)+data.length)%data.length;
-  load(today);
+  let last = 0;
+  try { last = Number(localStorage.getItem(lastPuzzle)); } catch {}
+  load(Number.isInteger(last) && puzzles[last] ? last : 0);
 }).catch(()=>{
   $("#clue").textContent="Unable to load";
   $("#progress").textContent="Reconnect and refresh to play.";
