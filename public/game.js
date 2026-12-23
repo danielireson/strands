@@ -261,7 +261,7 @@ $("#switch").onclick = () => {
   if (!puzzle) return;
   const next = nextPuzzle();
   modal("Switch puzzle",`
-    <p>Choose any puzzle. Gold outlines your current puzzle. Green marks completed puzzles.</p>
+    <p>Gold marks your current puzzle. Green marks completed puzzles.</p>
     <div class="choices"></div>
     ${next===undefined ? "" : '<button class="primary" id="next">Next puzzle</button>'}`);
   puzzles.forEach((p,n) => {
@@ -275,6 +275,9 @@ $("#switch").onclick = () => {
     b.onclick = () => n===number ? dialog.close() : load(n);
     $(".choices").append(b);
   });
+  const list = $(".choices");
+  const current = list.querySelector("[aria-current]");
+  list.scrollTop = current.offsetTop - (list.clientHeight - current.offsetHeight) / 2;
   if ($("#next")) $("#next").onclick=()=>load(next);
 };
 $("#record").onclick = () => {

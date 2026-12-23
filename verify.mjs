@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 const puzzles = JSON.parse(readFileSync("public/puzzles.json"));
 const themes = readFileSync("themes.txt","utf8").trim().split("\n");
 assert.equal(puzzles.length,themes.length);
+assert.equal(new Set(puzzles.map(p=>p.clue)).size,puzzles.length);
+assert.equal(new Set(puzzles.map(p=>p.board)).size,puzzles.length);
 const x=i=>i%6, y=i=>Math.floor(i/6);
 const adjacent=(i,j)=>Math.max(Math.abs(x(i)-x(j)),Math.abs(y(i)-y(j)))===1;
 const spans=(a,max)=>a.includes(0)&&a.includes(max);

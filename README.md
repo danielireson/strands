@@ -4,7 +4,7 @@ A mobile word puzzle built with vanilla JavaScript, SVG and CSS. Nginx serves th
 
 Run `python3 -m http.server 8765 --bind 127.0.0.1 -d public` and visit http://127.0.0.1:8765. Run `node verify.mjs` to check all boards.
 
-Players can switch between 30 puzzles at any time. The game reopens on the last puzzle played. Next puzzle skips completed boards and wraps around. Puzzle progress stays in local storage. The service worker stores the whole game offline after installation. Bump the cache version in `public/sw.js` for every asset change. If replacing existing puzzles, also change the storage key version in `game.js`.
+Players can switch between 100 puzzles at any time. The game reopens on the last puzzle played. Next puzzle skips completed boards and wraps around. Puzzle progress stays in local storage. The service worker stores the whole game offline after installation. Bump the cache version in `public/sw.js` for every asset change. If replacing existing puzzles, also change the storage key version in `game.js`.
 
 ## Authoring
 
