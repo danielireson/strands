@@ -50,7 +50,6 @@ function load(n) {
   silence();
   $("#label").textContent = `Puzzle ${n+1} of ${puzzles.length}`;
   $("#clue").textContent = puzzle.clue;
-  $("#clue").classList.toggle("long",puzzle.clue.length>15);
   tiles.forEach((tile,i) => tile.firstChild.textContent = puzzle.board[i].toUpperCase());
   paint();
 }
@@ -208,7 +207,7 @@ dialog.onclick = e => {
 $("#rules").onclick = () => {
   modal("How to play",`
     <p>Play at your own pace. Use the arrows to switch puzzles and pick up where you left off.</p>
-    <p>Find words linked by the clue in the landscape. Together they use every letter once.</p>
+    <p>Find words linked by the clue above the board. Together they use every letter once.</p>
     <p><b>Drag</b> through neighbouring letters in any direction, including diagonally. Lift to submit.</p>
     <p>Or <b>tap</b> letters, then tap the last one again or press Submit. Go back one tile to undo.</p>
     <p>The golden <b>trail word</b> connects two opposite edges and describes the theme.</p>

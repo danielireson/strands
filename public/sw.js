@@ -1,6 +1,6 @@
-const version = "wildwords-3";
+const version = "wildwords-4";
 self.addEventListener("install", e => e.waitUntil(
-  caches.open(version).then(cache=>cache.addAll(["/","/style.css","/game.js","/puzzles.json","/valley.svg","/icon.svg"]))
+  caches.open(version).then(cache=>cache.addAll(["/","/style.css","/game.js","/puzzles.json","/icon.svg"]))
 ));
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("wildwords-") && k!==version).map(k=>caches.delete(k))))
