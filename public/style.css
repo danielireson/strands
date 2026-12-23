@@ -1,0 +1,132 @@
+:root {
+  --ink:#163d34;
+  --green:#135a49;
+  --paper:#fbfaf4;
+  --line:#d7ded4;
+  --gold:#ffcc68;
+  --mint:#a0ddc2;
+  --width:min(90vw,420px, max(275px, (100svh - 215px)*.63));
+  font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink);
+  background:#edf1e8;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {
+  margin:0; min-height:100svh; display:grid; place-items:center;
+  background:repeating-radial-gradient(ellipse at 0% 0%,transparent 0 23px,#416e5010 24px,transparent 25px 34px),
+             repeating-radial-gradient(ellipse at 100% 100%,transparent 0 29px,#416e500b 30px,transparent 31px 40px);
+}
+main {
+  width:calc(var(--width) + 52px);padding:18px 26px 26px;
+  background:var(--paper);border-radius:30px;box-shadow:0 12px 60px #14382812,0 0 0 1px #1438280b;
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+}
+header,footer,#status,button,#meter,i {display:flex;align-items:center}
+header {height:44px;margin:0 -9px 16px 0}
+h1,h2,h3 {font-family:Georgia,"Times New Roman",serif; margin:0}
+h1 {font-size:clamp(26px,7.5vw,33px);letter-spacing:-1.5px;margin:0 auto 0 9px}
+button {
+  justify-content:center;cursor:pointer;background:none;border:none;color:inherit;
+  font:inherit;padding:0;min-width:44px;min-height:44px;border-radius:24px;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+button:active {transform:scale(.96)}
+button:focus-visible {outline:3px solid #e79a24;outline-offset:1px}
+button svg {width:23px;height:23px;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#banner {
+  background:#faedcc url(valley.svg) center/100% 100%;border-radius:18px;
+  height:calc(var(--width)*.276);display:flex;flex-direction:column;justify-content:center;
+  padding-left:5%;container-type:inline-size;
+}
+#label {font-size:clamp(10px,2.9cqw,12px);letter-spacing:1.5px;font-weight:750;color:#596643;text-transform:uppercase}
+h2 {font-size:7.8cqw;line-height:1.05;letter-spacing:-.035em;margin-top:6px;max-width:60%;text-wrap:balance}
+h2.long {font-size:6.1cqw}
+#status {height:56px;justify-content:space-between;padding:0 4px;position:relative;font-size:15px;font-weight:550}
+#progress strong {font-weight:800}
+#meter,i {gap:5px}
+#meter b,i b {width:11px;height:11px;background:#dce3da;border-radius:50%}
+#meter .trail {border-radius:3px;transform:rotate(45deg);margin-right:3px;background:#fff6db;border:2px solid #dda035}
+#meter .done {background:#3d9679}
+#meter .done.trail {background:var(--gold)}
+#entry,#message {position:absolute;inset:3px 0;display:grid;place-items:center;background:var(--paper);text-align:center}
+#entry {font-size:21px;letter-spacing:2px;font-weight:750;overflow-wrap:anywhere}
+#message {font-weight:650;font-size:15px}
+#grid {
+  width:100%;aspect-ratio:6/8;position:relative;display:grid;grid-template-columns:repeat(6,1fr);
+  grid-template-rows:repeat(8,1fr);touch-action:none;container-type:inline-size;
+}
+.tile {
+  position:relative;min-width:0;min-height:0;font-size:6.6cqw;font-weight:600;line-height:1;
+  color:#203c35;pointer-events:auto;
+}
+.tile:before {
+  content:"";position:absolute;inset:6%;border-radius:25%;background:#fff;
+  border:1px solid #dce2d8;box-shadow:0 2px 0 #d9dfd5;
+}
+.tile span {position:relative;z-index:2;pointer-events:none}
+.tile:active {transform:none}
+.tile.hinted:before {border:2px dashed #2b8667;background:#ecf6ed}
+.tile.first:before {box-shadow:inset 0 0 0 3px var(--mint)}
+.tile.solved:before,.tile.active:before {background:var(--paint);border:none;box-shadow:none}
+.tile.active {color:white}
+.tile.active span {animation:pop .15s ease-out}
+@keyframes pop {50% {transform:scale(1.24)}}
+#grid svg {position:absolute;width:100%;height:100%;pointer-events:none;z-index:1}
+footer {margin:20px 3px 0;gap:12px}
+footer button,article button {
+  gap:8px;font-weight:650;font-size:16px;border:1.5px solid var(--green);color:var(--green);
+  min-height:48px;flex:1
+}
+#hint,#submit,article .primary {background:var(--green);color:white}
+footer svg {width:21px;height:21px}
+i {gap:3px}
+i b {width:6px;height:6px;background:#ffffff55}
+i b.filled {background:var(--gold)}
+dialog {
+  width:min(92vw,400px);max-height:85svh;padding:28px 24px;border:0;border-radius:24px;
+  color:inherit;background:var(--paper);box-shadow:0 14px 42px #0a36292e;
+}
+dialog::backdrop {background:#102e2990}
+#close {position:absolute;right:9px;top:10px;font-size:27px}
+h3 {font-size:28px;letter-spacing:-.6px;margin:0 20px 16px 0}
+p {line-height:1.48;margin:12px 0}
+article button {width:100%;margin-top:15px}
+small {color:#52675f;line-height:1.5}
+.days {display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:14px}
+.days button {margin:0;border-radius:12px;border:1px solid var(--line);min-width:0;min-height:40px}
+.days .played,.chip {background:var(--mint)}
+.days .today {border:2px solid #c58418}
+.chip {display:inline-block;border-radius:9px;padding:7px 10px;margin:3px 4px 3px 0;font-size:14px;font-weight:600}
+.chip.gold {background:var(--gold)}
+.chip.bonus {background:#e6ebe3}
+.share {white-space:pre-wrap;line-height:1.7}
+@media(max-width:540px),(max-height:850px) {
+  body {background:var(--paper);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  main {width:var(--width);padding:8px 0 14px;box-shadow:none;border-radius:0}
+  header {margin-bottom:10px}
+  footer {margin-top:14px}
+  #status {height:49px}
+}
+@media(max-height:700px),(max-width:355px) {
+  :root {--width:min(92vw,max(272px,(100svh - 165px)*.62))}
+  header {margin-bottom:5px}
+  header button {min-width:38px}
+  header img {width:30px;height:30px}
+  #status {height:40px;font-size:14px}
+  #meter {gap:4px}
+  #meter b {width:9px;height:9px}
+  footer {margin-top:10px}
+  footer button {font-size:14px;min-height:42px}
+}
+@media(prefers-reduced-motion:reduce){.tile.active span {animation:none}}
+@media(max-height:620px) {
+  main {padding:2px 0 6px}
+  header {height:38px;margin-bottom:2px}
+  #banner {height:62px}
+  #status {height:34px}
+  footer {margin-top:7px}
+}
+@media(min-width:541px) and (min-height:851px) {
+  :root {--width:min(420px, (100svh - 238px)*.62)}
+}

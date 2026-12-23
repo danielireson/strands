@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbfaf4">
+<title>Wildwords • Daily word trails</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4 2.8Q12 12 12 14m0 3h.01"/></symbol>
+<symbol id="stats" viewBox="0 0 24 24"><rect x="3" y="11" width="4" height="10" rx="1"/><rect x="10" y="3" width="4" height="18" rx="1"/><rect x="17" y="7" width="4" height="14" rx="1"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="bulb" viewBox="0 0 24 24"><path d="M9 17C9 13 5 13 5 9a7 7 0 1 1 14 0c0 4-4 4-4 8zM10 21h4"/></symbol>
+<symbol id="delete" viewBox="0 0 24 24"><path d="M9 5h12v14H9l-7-7zM12 10l4 4m0-4-4 4"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+</svg>
+<main>
+<header>
+<img src="icon.svg" width="36" height="36" alt=""><h1>Wildwords</h1>
+<button id="archive" aria-label="Puzzle calendar"><svg><use href="#calendar"/></svg></button>
+<button id="record" aria-label="Statistics"><svg><use href="#stats"/></svg></button>
+<button id="rules" aria-label="How to play"><svg><use href="#help"/></svg></button>
+</header>
+<section id="banner">
+<div id="label">Daily puzzle</div>
+<h2 id="clue">Loading…</h2>
+</section>
+<section id="status">
+<div id="progress"></div><div id="meter"></div>
+<div id="entry" hidden></div><div role="status" id="message" hidden></div>
+</section>
+<div id="grid" role="group" aria-label="Word board"></div>
+<footer>
+<button id="hint"><svg><use href="#bulb"/></svg><span>Hint</span><i></i></button>
+<button id="words"><svg><use href="#book"/></svg>My words</button>
+<button id="clear" hidden><svg><use href="#delete"/></svg>Clear</button>
+<button id="submit" hidden><svg><use href="#check"/></svg>Submit</button>
+</footer>
+</main>
+<dialog><button id="close" aria-label="Close">×</button><article></article></dialog>
+<noscript>Enable JavaScript to play Wildwords.</noscript>
+</body></html>
