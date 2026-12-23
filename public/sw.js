@@ -1,4 +1,4 @@
-const version = "wildwords-1";
+const version = "wildwords-2";
 self.addEventListener("install", e => e.waitUntil(
   caches.open(version).then(cache=>cache.addAll(["/","/style.css","/game.js","/puzzles.json","/valley.svg","/icon.svg"]))
 ));

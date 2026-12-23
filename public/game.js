@@ -106,7 +106,9 @@ function submit() {
   const guess = word(selection);
   const n = answers.indexOf(guess);
   let feedback;
-  if (n !== -1 && !state.found.includes(n)) {
+  if (n !== -1 && puzzle.paths[n].some((tile, i) => tile !== selection[i])) {
+    feedback = "Right word! Try another path.";
+  } else if (n !== -1 && !state.found.includes(n)) {
     state.found.push(n);
     state.moves.push(n===0?"🟨":"🟩");
     if (state.hint === n) state.hint = null;
