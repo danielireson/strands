@@ -111,12 +111,25 @@ small {color:#52675f;line-height:1.5}
   #status {height:41px}
 }
 @media(max-width:540px) {
-  /* Keep the game in normal flow when mobile browser bars resize the viewport. */
   body {display:block;min-height:0}
-  main {margin-inline:auto;padding-top:clamp(8px, 2svh, 20px)}
+  main {
+    --edge:clamp(8px,2svh,20px);
+    display:flex;flex-direction:column;justify-content:space-between;
+    --available:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    min-height:var(--available);
+    max-width:max(272px,(var(--available) - 272px)*.75);
+    margin-inline:auto;padding:var(--edge) 0 0;
+  }
+  main > * {flex-shrink:0}
+  #banner {padding-block:clamp(9px,2svh,18px)}
+  footer {
+    position:sticky;bottom:env(safe-area-inset-bottom);z-index:3;
+    padding-bottom:var(--edge);background:var(--paper);
+  }
 }
 @media(max-height:700px),(max-width:355px) {
   :root {--width:min(92vw,max(272px,(100svh - 165px)*.62))}
+  main {max-width:max(272px,(var(--available) - 230px)*.75)}
   header {margin-bottom:5px}
   header button {min-width:38px}
   header img {width:30px;height:30px}
@@ -128,7 +141,7 @@ small {color:#52675f;line-height:1.5}
 }
 @media(prefers-reduced-motion:reduce){.tile.active span {animation:none}}
 @media(max-height:620px) {
-  main {padding:2px 0 6px}
+  main {--edge:6px;padding:6px 0 0}
   header {height:38px;margin-bottom:2px}
   #banner {padding-block:6px}
   #status {height:34px}
