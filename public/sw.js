@@ -1,4 +1,4 @@
-const version = "wildwords-10";
+const version = "wildwords-11";
 const files = ["/","/style.css","/game.js","/puzzles.json","/strands.svg"];
 
 self.addEventListener("install", event => {
