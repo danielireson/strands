@@ -103,11 +103,17 @@ small {color:#52675f;line-height:1.5}
 .chip.bonus {background:#e6ebe3}
 .share {white-space:pre-wrap;line-height:1.7}
 @media(max-width:540px),(max-height:850px) {
-  body {background:var(--paper);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  :root {background:var(--paper)}
+  body {background:none;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
   main {width:var(--width);padding:8px 0 14px;box-shadow:none;border-radius:0}
   header {margin-bottom:7px}
   footer {margin-top:14px}
   #status {height:41px}
+}
+@media(max-width:540px) {
+  /* Keep the game in normal flow when mobile browser bars resize the viewport. */
+  body {display:block;min-height:0}
+  main {margin-inline:auto;padding-top:clamp(8px, 2svh, 20px)}
 }
 @media(max-height:700px),(max-width:355px) {
   :root {--width:min(92vw,max(272px,(100svh - 165px)*.62))}
