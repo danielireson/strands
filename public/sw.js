@@ -1,5 +1,5 @@
-const version = "wildwords-7";
-const files = ["/","/style.css","/game.js","/puzzles.json","/icon.svg"];
+const version = "wildwords-8";
+const files = ["/","/style.css","/game.js","/puzzles.json","/strands.svg"];
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {

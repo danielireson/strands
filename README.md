@@ -1,4 +1,4 @@
-# Wildwords
+# Strands
 
 A mobile word puzzle built with vanilla JavaScript, SVG and CSS. Nginx serves the contents of `public/` on port 3000. No database or server-side code is needed.
 
@@ -11,8 +11,8 @@ Players can switch between 100 puzzles at any time. The game reopens on the last
 Each line of `themes.txt` contains a clue, a pipe and a list of distinct lowercase words totalling 48 letters. The first word must reach opposite edges. The generator looks for a continuous walk covering all tiles, then partitions it into compact word paths. It also finds bonus words on each board using the MIT-licensed an-array-of-english-words dictionary. Its notice is in `public/words-license.txt`.
 
 ```sh
-npm install --prefix /tmp/wildwords-generator --ignore-scripts an-array-of-english-words@2.0.0
-python3 generate.py /tmp/wildwords-generator/node_modules/an-array-of-english-words/index.json
+npm install --prefix /tmp/strands-generator --ignore-scripts an-array-of-english-words@2.0.0
+python3 generate.py /tmp/strands-generator/node_modules/an-array-of-english-words/index.json
 node verify.mjs
 ```
 

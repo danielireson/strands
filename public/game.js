@@ -290,7 +290,7 @@ $("#record").onclick = () => {
     <small>Progress is saved in this browser.</small>`);
 };
 function results() {
-  const score = "Wildwords #"+(number+1)+" · "+puzzle.clue+"\n"+state.moves.join("")+
+  const score = "Strands #"+(number+1)+" · "+puzzle.clue+"\n"+state.moves.join("")+
     "\n"+state.used+" hints · "+state.bonus.length+" bonus words";
   const next = nextPuzzle();
   modal("Puzzle complete!",'<div class="share"></div>'+
