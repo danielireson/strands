@@ -1,0 +1,16 @@
+{
+  "name": "strands",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "serve public --no-clipboard --listen tcp://127.0.0.1:8765",
+    "test": "node --test",
+    "generate": "node scripts/generate.js"
+  },
+  "devDependencies": {
+    "an-array-of-english-words": "2.0.0",
+    "random-js": "2.1.0",
+    "serve": "14.2.8"
+  }
+}
