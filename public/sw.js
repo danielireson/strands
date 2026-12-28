@@ -1,36 +1,38 @@
-const version = "wildwords-11";
-const files = ["/","/style.css","/game.js","/puzzles.json","/strands.svg"];
+const version = "strands-v1";
+const files = [
+  "/",
+  "/style.css",
+  "/game.js",
+  "/puzzle.js",
+  "/storage.js",
+  "/puzzles.json",
+  "/strands.svg",
+];
 
-self.addEventListener("install", event => {
-  event.waitUntil((async () => {
-    const cache = await caches.open(version);
-    await cache.addAll(files.map(url => new Request(url, {cache:"reload"})));
-    await self.skipWaiting();
-  })());
-});
+async function install() {
+  const cache = await caches.open(version);
+  await cache.addAll(files.map((url) => new Request(url, { cache: "reload" })));
+  await self.skipWaiting();
+}
 
-self.addEventListener("activate", event => {
-  event.waitUntil((async () => {
-    const old = (await caches.keys()).filter(k => k.startsWith("wildwords-") && k !== version);
-    await self.clients.claim();
-    await Promise.all(old.map(k => caches.delete(k)));
-    // Versions 1–4 have no update listener. Refresh those pages once.
-    if (old.some(k => /^wildwords-[1-4]$/.test(k))) {
-      const tabs = await self.clients.matchAll({type:"window"});
-      // Navigation fetches wait for activation to finish, so don't await them here.
-      for (const tab of tabs) {
-        if (new URL(tab.url).pathname === "/") tab.navigate(tab.url).catch(() => {});
-      }
-    }
-  })());
-});
+async function activate() {
+  const cachesToRemove = (await caches.keys()).filter(
+    (name) => name.startsWith("strands-") && name !== version,
+  );
+  await Promise.all(cachesToRemove.map((name) => caches.delete(name)));
+  await self.clients.claim();
+}
 
-self.addEventListener("fetch", event => {
-  const url = new URL(event.request.url);
-  if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
-  if (!files.includes(url.pathname)) return;
-  event.respondWith((async () => {
-    const cache = await caches.open(version);
-    return (await cache.match(url.pathname)) || fetch(event.request);
-  })());
+self.addEventListener("install", (event) => event.waitUntil(install()));
+self.addEventListener("activate", (event) => event.waitUntil(activate()));
+
+self.addEventListener("fetch", (event) => {
+  const { request } = event;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin) return;
+  const path = url.pathname === "/index.html" ? "/" : url.pathname;
+  if (!files.includes(path)) return;
+  event.respondWith(
+    caches.match(path, { cacheName: version }).then((response) => response || fetch(request)),
+  );
 });
