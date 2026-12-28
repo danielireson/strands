@@ -9,7 +9,7 @@
 
 ## Puzzles
 
-- Append themes to `puzzles/themes.txt`. Puzzle indices identify browser saves, and changing an earlier theme can affect later layouts.
+- Append themes to `data/themes.json` with a unique `clue` and a `words` array, trail word first. Puzzle indices identify browser saves, and changing an earlier theme can affect later layouts.
 - Run `npm run generate` after editing themes or the generator. Commit the generated `public/puzzles.json` without hand-editing it.
 - Check that only the first word spans opposite edges. An answer must follow its exact tile path, even when another path spells the same word.
 - If changing existing layouts or the saved data format, address compatibility in `storage.js` before releasing.

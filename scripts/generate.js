@@ -1,11 +1,23 @@
 #!/usr/bin/env node
-import { readFileSync, writeFileSync } from "node:fs";
+
+import { writeFileSync } from "node:fs";
 import { MersenneTwister19937 } from "random-js";
+import themes from "../data/themes.json" with { type: "json" };
 import words from "an-array-of-english-words/index.json" with { type: "json" };
-import { COLUMNS, ROWS, SIZE, adjacent, column, row, MIN_BONUS_LENGTH } from "../public/puzzle.js";
+import {
+  COLUMNS,
+  ROWS,
+  SIZE,
+  adjacent,
+  column,
+  row,
+  MIN_BONUS_LENGTH,
+} from "../public/puzzle.js";
 
 const tiles = Array.from({ length: SIZE }, (_, index) => index);
-const neighbours = tiles.map((tile) => tiles.filter((other) => adjacent(tile, other)));
+const neighbours = tiles.map((tile) =>
+  tiles.filter((other) => adjacent(tile, other)),
+);
 
 // Match the original seeded sequence so rebuilding doesn't move any letters.
 const random = MersenneTwister19937.seedWithArray([174]);
@@ -38,7 +50,8 @@ function wordOrder(count) {
 
 function spans(path) {
   return (
-    (path.some((i) => column(i) === 0) && path.some((i) => column(i) === COLUMNS - 1)) ||
+    (path.some((i) => column(i) === 0) &&
+      path.some((i) => column(i) === COLUMNS - 1)) ||
     (path.some((i) => row(i) === 0) && path.some((i) => row(i) === ROWS - 1))
   );
 }
@@ -64,7 +77,9 @@ function crossesDiagonal(walk, from, to) {
 function layout(answers) {
   // Start with alternating rows. Connecting the end to a neighbour and
   // reversing the remaining tail keeps a single walk visiting every tile.
-  const walk = tiles.map((tile) => (row(tile) % 2 ? tile + COLUMNS - 1 - 2 * column(tile) : tile));
+  const walk = tiles.map((tile) =>
+    row(tile) % 2 ? tile + COLUMNS - 1 - 2 * column(tile) : tile,
+  );
   let best;
   let bestScore = -1;
   for (let attempt = 0; attempt < 18000; attempt++) {
@@ -94,10 +109,13 @@ function layout(answers) {
 }
 
 function indexDictionary(words) {
-  const dictionary = new Set(words.filter((word) => word.length >= MIN_BONUS_LENGTH));
+  const dictionary = new Set(
+    words.filter((word) => word.length >= MIN_BONUS_LENGTH),
+  );
   const prefixes = new Set();
   for (const word of dictionary) {
-    for (let length = 1; length < word.length; length++) prefixes.add(word.slice(0, length));
+    for (let length = 1; length < word.length; length++)
+      prefixes.add(word.slice(0, length));
   }
   return { dictionary, prefixes };
 }
@@ -119,38 +137,42 @@ function bonusWords(board, { dictionary, prefixes }) {
   return [...found].sort();
 }
 
-function readThemes() {
-  const text = readFileSync(new URL("../puzzles/themes.txt", import.meta.url), "utf8");
+function validateThemes() {
+  if (!Array.isArray(themes) || !themes.length) {
+    throw new Error("Expected a non-empty array in data/themes.json");
+  }
+
   const clues = new Set();
-  return text
-    .trimEnd()
-    .split(/\r?\n/)
-    .map((line, index) => {
-      const [clue, list, extra] = line.split("|");
-      const answers = list?.split(" ") ?? [];
-      const error = (message) => {
-        throw new Error(`Line ${index + 1} (${clue}): ${message}`);
-      };
-      if (!clue.trim() || extra !== undefined || !list) error("Expected clue|words");
-      if (clues.has(clue)) error("Duplicate clue");
-      clues.add(clue);
-      if (
-        answers.length < 5 ||
-        answers.some((word) => !/^[a-z]+$/.test(word)) ||
-        new Set(answers).size !== answers.length
-      )
-        error("Expected at least five distinct lowercase words");
-      if (answers.join("").length !== SIZE) error(`Expected ${SIZE} letters`);
-      return { clue, answers };
-    });
+  for (const [index, theme] of themes.entries()) {
+    const { clue, words } = theme ?? {};
+    if (typeof clue !== "string" || !clue.trim()) {
+      throw new Error(`Theme ${index + 1} needs a clue`);
+    }
+    if (clues.has(clue)) throw new Error(`Duplicate clue: ${clue}`);
+    clues.add(clue);
+    if (
+      !Array.isArray(words) ||
+      words.length < 5 ||
+      words.some(
+        (word) => typeof word !== "string" || !/^[a-z]+$/.test(word),
+      ) ||
+      new Set(words).size !== words.length
+    ) {
+      throw new Error(`"${clue}" needs at least five distinct lowercase words`);
+    }
+    if (words.join("").length !== SIZE) {
+      throw new Error(`"${clue}" must contain ${SIZE} letters`);
+    }
+  }
 }
 
 function main() {
-  const themes = readThemes();
+  validateThemes();
   const dictionary = indexDictionary(words);
-  const puzzles = themes.map(({ clue, answers }) => {
+  const puzzles = themes.map(({ clue, words: answers }) => {
     const paths = layout(answers);
-    if (!paths) throw new Error(`No valid layout for "${clue}". Check the trail word.`);
+    if (!paths)
+      throw new Error(`No valid layout for "${clue}". Check the trail word.`);
     const letters = [];
     paths.forEach((path, index) =>
       path.forEach((tile, offset) => (letters[tile] = answers[index][offset])),
@@ -161,7 +183,8 @@ function main() {
   // Keep the compact, ASCII-escaped format of the published collection.
   const json = JSON.stringify(puzzles).replace(
     /[^\x00-\x7f]/g,
-    (character) => "\\u" + character.charCodeAt(0).toString(16).padStart(4, "0"),
+    (character) =>
+      "\\u" + character.charCodeAt(0).toString(16).padStart(4, "0"),
   );
   writeFileSync(new URL("../public/puzzles.json", import.meta.url), json);
   console.log(`Generated ${puzzles.length} puzzles.`);

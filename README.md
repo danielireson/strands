@@ -27,13 +27,16 @@ If changes aren't showing up, bypass the service worker in your browser's develo
 
 ## Creating puzzles
 
-Add a line to [puzzles/themes.txt](puzzles/themes.txt) using the same format as the first puzzle.
+Append an object to the array in [data/themes.json](data/themes.json). Here's the first puzzle as an example.
 
-```text
-Into the wild|woodland badger rabbit squirrel deer fox mouse hedgehog
+```json
+{
+  "clue": "Into the wild",
+  "words": ["woodland", "badger", "rabbit", "squirrel", "deer", "fox", "mouse", "hedgehog"]
+}
 ```
 
-Write a unique clue followed by a pipe and at least five distinct lowercase words totalling 48 letters. Put the trail word first.
+Give each puzzle a unique clue and at least five distinct lowercase words totalling 48 letters. Put the trail word first, then regenerate the boards.
 
 ```shell
 npm run generate

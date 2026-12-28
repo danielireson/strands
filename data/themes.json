@@ -1,0 +1,1002 @@
+[
+  {
+    "clue": "Into the wild",
+    "words": ["woodland", "badger", "rabbit", "squirrel", "deer", "fox", "mouse", "hedgehog"]
+  },
+  {
+    "clue": "Catch a wave",
+    "words": ["seaside", "shells", "tide", "sandcastle", "gull", "beach", "surf", "dune", "crab"]
+  },
+  {
+    "clue": "Rise and shine",
+    "words": ["breakfast", "toast", "cereal", "bacon", "waffle", "muffin", "coffee", "juice"]
+  },
+  {
+    "clue": "Under the big top",
+    "words": ["circus", "clown", "juggler", "acrobat", "ringmaster", "tricks", "trapeze"]
+  },
+  {
+    "clue": "Take the stage",
+    "words": ["orchestra", "violin", "flute", "harp", "trumpet", "cello", "oboe", "clarinet"]
+  },
+  {
+    "clue": "Up in the air",
+    "words": ["weather", "sunny", "cloudy", "thunder", "rain", "hail", "snow", "windy", "breeze"]
+  },
+  {
+    "clue": "A cut above",
+    "words": ["haircut", "trim", "curls", "fringe", "bangs", "shampoo", "comb", "razor", "dryer"]
+  },
+  {
+    "clue": "All aboard",
+    "words": ["railway", "engine", "carriage", "platform", "ticket", "tracks", "station"]
+  },
+  {
+    "clue": "Make a wish",
+    "words": ["birthday", "party", "candles", "cake", "gifts", "balloons", "ribbon", "cards"]
+  },
+  {
+    "clue": "Down to earth",
+    "words": ["garden", "shovel", "rake", "flowers", "seeds", "compost", "soil", "weeds", "hose"]
+  },
+  {
+    "clue": "After dark",
+    "words": ["nighttime", "stars", "moon", "dreams", "pillow", "sleep", "sunset", "blanket"]
+  },
+  {
+    "clue": "Something fishy",
+    "words": ["aquarium", "shark", "coral", "eel", "angelfish", "turtle", "ray", "guppy", "reef"]
+  },
+  {
+    "clue": "Pack your bags",
+    "words": ["vacation", "passport", "flight", "hotel", "suitcase", "tour", "beach", "pool"]
+  },
+  {
+    "clue": "Spice it up",
+    "words": ["seasoning", "pepper", "chili", "cumin", "ginger", "paprika", "basil", "thyme"]
+  },
+  {
+    "clue": "On the move",
+    "words": ["transport", "taxi", "train", "bicycle", "tram", "boat", "plane", "ferry", "truck"]
+  },
+  {
+    "clue": "Hot off the press",
+    "words": ["newspaper", "editor", "headline", "column", "story", "print", "photo", "news"]
+  },
+  {
+    "clue": "Game on",
+    "words": ["sports", "tennis", "baseball", "hockey", "chess", "soccer", "boxing", "rugby"]
+  },
+  {
+    "clue": "In stitches",
+    "words": ["sewing", "needle", "thread", "thimble", "button", "fabric", "stitch", "patch"]
+  },
+  {
+    "clue": "Read all about it",
+    "words": ["library", "books", "shelf", "novel", "pages", "author", "cover", "fiction", "ink"]
+  },
+  {
+    "clue": "Lights, camera…",
+    "words": ["cinema", "popcorn", "actor", "movie", "screen", "ticket", "director", "scene"]
+  },
+  {
+    "clue": "Let it snow",
+    "words": ["winter", "frost", "scarf", "mittens", "boots", "sled", "snowflake", "ice", "coat"]
+  },
+  {
+    "clue": "Pick a bunch",
+    "words": ["flowers", "rose", "daisy", "orchid", "lily", "violet", "tulip", "jasmine", "iris"]
+  },
+  {
+    "clue": "Sweet tooth",
+    "words": ["dessert", "pudding", "brownie", "cookie", "cake", "cupcake", "sundae", "tart"]
+  },
+  {
+    "clue": "In the kitchen",
+    "words": ["cookware", "skillet", "pan", "ladle", "kettle", "griddle", "pots", "saucepan"]
+  },
+  {
+    "clue": "Wild at heart",
+    "words": ["safari", "zebra", "lions", "elephant", "rhino", "leopard", "giraffe", "hippo"]
+  },
+  {
+    "clue": "Out of this world",
+    "words": ["planets", "mercury", "venus", "earth", "mars", "saturn", "jupiter", "neptune"]
+  },
+  {
+    "clue": "Hitting the road",
+    "words": ["roadtrip", "camera", "snacks", "radio", "fuel", "highway", "motel", "luggage"]
+  },
+  {
+    "clue": "Shape up",
+    "words": ["geometry", "circle", "square", "triangle", "angle", "line", "cube", "oval", "arc"]
+  },
+  {
+    "clue": "In full colour",
+    "words": ["rainbow", "red", "orange", "yellow", "green", "blue", "indigo", "violet", "light"]
+  },
+  {
+    "clue": "Set the table",
+    "words": ["dinner", "plate", "knife", "fork", "spoon", "napkin", "glass", "bowl", "placemat"]
+  },
+  {
+    "clue": "Under canvas",
+    "words": ["camping", "tent", "fire", "lantern", "compass", "backpack", "trail", "stakes"]
+  },
+  {
+    "clue": "Fresh from the oven",
+    "words": ["bakery", "bread", "croissant", "bagel", "loaf", "roll", "pastry", "dough", "tart"]
+  },
+  {
+    "clue": "The plot thickens",
+    "words": ["mystery", "suspect", "trace", "alibi", "motive", "witness", "sleuth", "crime"]
+  },
+  {
+    "clue": "Take a hike",
+    "words": ["mountain", "ascent", "ridge", "slope", "valley", "summit", "cliff", "glacier"]
+  },
+  {
+    "clue": "A little bird told me",
+    "words": ["songbird", "larks", "sparrow", "robin", "wrens", "finch", "swallow", "thrush"]
+  },
+  {
+    "clue": "On the rocks",
+    "words": ["minerals", "quartz", "mica", "diamond", "gypsum", "talc", "gold", "copper", "tin"]
+  },
+  {
+    "clue": "Slice of life",
+    "words": ["pizzeria", "cheese", "olives", "tomato", "garlic", "basil", "mushroom", "ham"]
+  },
+  {
+    "clue": "In the saddle",
+    "words": ["horseback", "reins", "stirrup", "bridle", "gallop", "trot", "stables", "mane"]
+  },
+  {
+    "clue": "Ready for takeoff",
+    "words": ["airport", "runway", "pilot", "gate", "boarding", "luggage", "terminal", "jet"]
+  },
+  {
+    "clue": "By the book",
+    "words": ["hardback", "title", "prologue", "epilogue", "cover", "index", "spine", "page"]
+  },
+  {
+    "clue": "A royal welcome",
+    "words": ["castle", "tower", "moat", "knight", "prince", "crown", "throne", "drawbridge"]
+  },
+  {
+    "clue": "Keep it down",
+    "words": ["whisper", "hush", "murmur", "mutter", "silence", "quiet", "soft", "secret", "low"]
+  },
+  {
+    "clue": "Off the hook",
+    "words": ["fishing", "tackle", "bait", "reel", "lure", "rod", "line", "trout", "salmon", "perch"]
+  },
+  {
+    "clue": "Good chemistry",
+    "words": ["elements", "carbon", "oxygen", "iron", "neon", "helium", "silver", "zinc", "lead"]
+  },
+  {
+    "clue": "At your service",
+    "words": ["tennis", "racket", "volley", "deuce", "ace", "court", "serve", "net", "lob", "return"]
+  },
+  {
+    "clue": "Mix it up",
+    "words": ["smoothie", "banana", "mango", "berries", "yogurt", "honey", "peach", "orange"]
+  },
+  {
+    "clue": "All that glitters",
+    "words": ["jewellery", "necklace", "bracelet", "rings", "pendant", "pearl", "brooch"]
+  },
+  {
+    "clue": "Gone to the dogs",
+    "words": ["breeds", "poodle", "beagle", "collie", "spaniel", "boxer", "terrier", "husky"]
+  },
+  {
+    "clue": "A brush with colour",
+    "words": ["painting", "easel", "canvas", "palette", "brush", "acrylic", "oils", "artist"]
+  },
+  {
+    "clue": "Signed and sealed",
+    "words": ["mailroom", "stamps", "letter", "envelope", "address", "parcel", "mailbox"]
+  },
+  {
+    "clue": "Top it off",
+    "words": ["headwear", "fedora", "bonnet", "beret", "helmet", "tiara", "beanie", "bowler"]
+  },
+  {
+    "clue": "Step by step",
+    "words": ["dances", "ballet", "tango", "waltz", "salsa", "tap", "jazz", "swing", "disco", "folk"]
+  },
+  {
+    "clue": "In the bag",
+    "words": ["shopping", "basket", "checkout", "coupon", "aisle", "sale", "receipt", "cash"]
+  },
+  {
+    "clue": "Turn over a leaf",
+    "words": ["forest", "maple", "pine", "oak", "cedar", "willow", "birch", "elm", "spruce", "beech"]
+  },
+  {
+    "clue": "A perfect pitch",
+    "words": ["baseball", "bat", "glove", "diamond", "dugout", "pitcher", "catcher", "bases"]
+  },
+  {
+    "clue": "A good brew",
+    "words": ["coffee", "latte", "espresso", "mocha", "beans", "roast", "cream", "filter", "cup"]
+  },
+  {
+    "clue": "Just add water",
+    "words": ["swimming", "goggles", "pool", "lane", "dive", "splash", "stroke", "float", "kick"]
+  },
+  {
+    "clue": "A bug’s life",
+    "words": ["insects", "beetle", "moth", "cricket", "wasp", "ant", "fly", "butterfly", "aphid"]
+  },
+  {
+    "clue": "Home sweet home",
+    "words": ["household", "kitchen", "lounge", "bathroom", "bedroom", "attic", "cellar"]
+  },
+  {
+    "clue": "Going in circles",
+    "words": ["wheels", "bicycle", "wagon", "scooter", "car", "cart", "truck", "bus", "train", "van"]
+  },
+  {
+    "clue": "Pulling strings",
+    "words": ["puppets", "marionette", "stage", "shadow", "glove", "show", "theatre", "hand"]
+  },
+  {
+    "clue": "Lost at sea",
+    "words": ["sailing", "anchor", "mast", "deck", "hull", "rope", "canvas", "rudder", "captain"]
+  },
+  {
+    "clue": "Feeling blue",
+    "words": ["shades", "navy", "cobalt", "azure", "teal", "sky", "denim", "indigo", "cyan", "royal"]
+  },
+  {
+    "clue": "A matter of time",
+    "words": ["clocks", "hour", "minute", "second", "alarm", "dial", "hand", "pendulum", "watch"]
+  },
+  {
+    "clue": "Handle with care",
+    "words": ["fragile", "glass", "vase", "china", "mirror", "crystal", "flute", "porcelain"]
+  },
+  {
+    "clue": "Fit for a feast",
+    "words": ["banquet", "chicken", "gravy", "turkey", "stuffing", "carrots", "potatoes"]
+  },
+  {
+    "clue": "Aim high",
+    "words": ["archery", "arrow", "target", "quiver", "string", "score", "bullseye", "shaft"]
+  },
+  {
+    "clue": "An open and shut case",
+    "words": ["fasteners", "zipper", "button", "buckle", "clasp", "snap", "hook", "pin", "rivet"]
+  },
+  {
+    "clue": "On the farm",
+    "words": ["animals", "bull", "pig", "sheep", "horse", "goat", "duck", "goose", "chicken", "calf"]
+  },
+  {
+    "clue": "Point and shoot",
+    "words": ["camera", "lens", "shutter", "flash", "focus", "zoom", "tripod", "film", "picture"]
+  },
+  {
+    "clue": "A penny for them",
+    "words": ["currency", "pound", "dollar", "euro", "yen", "peso", "rupee", "franc", "rand", "baht"]
+  },
+  {
+    "clue": "Look up",
+    "words": ["astronomy", "comet", "star", "orbit", "moon", "galaxy", "meteor", "nebula", "sun"]
+  },
+  {
+    "clue": "Just my type",
+    "words": ["keyboard", "shift", "enter", "space", "escape", "tab", "delete", "return", "caps"]
+  },
+  {
+    "clue": "On foot",
+    "words": ["walking", "pace", "hike", "march", "stride", "wander", "amble", "trek", "saunter"]
+  },
+  {
+    "clue": "In the spotlight",
+    "words": ["theatre", "curtain", "stage", "actor", "script", "seats", "props", "show", "play"]
+  },
+  {
+    "clue": "Keep your cool",
+    "words": ["freezer", "ice", "frost", "bag", "sorbet", "cubes", "frozen", "chill", "popsicle"]
+  },
+  {
+    "clue": "All in a row",
+    "words": ["bowling", "pins", "alley", "bowler", "strike", "spare", "lane", "gutter", "shoes"]
+  },
+  {
+    "clue": "A hard day’s work",
+    "words": ["careers", "doctor", "teacher", "lawyer", "baker", "plumber", "nurse", "pilot"]
+  },
+  {
+    "clue": "Watch your step",
+    "words": ["venomous", "cobra", "asp", "viper", "scorpion", "spider", "adder", "snake", "bee"]
+  },
+  {
+    "clue": "A clean sweep",
+    "words": ["cleaning", "broom", "mop", "bucket", "sponge", "soap", "dust", "cloth", "laundry"]
+  },
+  {
+    "clue": "Sounds familiar",
+    "words": ["noises", "buzz", "hiss", "bang", "crackle", "pop", "thud", "whistle", "hum", "rattle"]
+  },
+  {
+    "clue": "Checkmate",
+    "words": ["chessboard", "pawn", "rook", "knight", "bishop", "queen", "king", "castle", "row"]
+  },
+  {
+    "clue": "A splendid spread",
+    "words": ["picnic", "blanket", "sandwiches", "fruit", "basket", "lemonade", "cheese"]
+  },
+  {
+    "clue": "A little magic",
+    "words": ["wizard", "wand", "spell", "potion", "cauldron", "robe", "magic", "broom", "charm"]
+  },
+  {
+    "clue": "Written in the stars",
+    "words": ["zodiac", "aries", "virgo", "leo", "taurus", "pisces", "cancer", "libra", "gemini"]
+  },
+  {
+    "clue": "In your pocket",
+    "words": ["coinage", "penny", "dime", "nickel", "quarter", "change", "cash", "purse", "cent"]
+  },
+  {
+    "clue": "The long and short",
+    "words": ["length", "centimetre", "yard", "mile", "foot", "ruler", "inches", "kilometre"]
+  },
+  {
+    "clue": "Around the world",
+    "words": ["countries", "canada", "iran", "france", "madagascar", "argentina", "peru"]
+  },
+  {
+    "clue": "Strike a chord",
+    "words": ["strings", "guitar", "violin", "cello", "banjo", "harp", "bass", "ukulele", "lute"]
+  },
+  {
+    "clue": "A hive of activity",
+    "words": ["honeybee", "queen", "worker", "drone", "wax", "pollen", "nectar", "comb", "honey"]
+  },
+  {
+    "clue": "In hot water",
+    "words": ["bathroom", "towel", "soap", "bubbles", "tap", "tub", "shower", "sponge", "mirror"]
+  },
+  {
+    "clue": "Beneath the waves",
+    "words": ["seafood", "prawn", "lobster", "oyster", "clam", "squid", "crab", "mussel", "tuna"]
+  },
+  {
+    "clue": "On thin ice",
+    "words": ["skating", "blades", "rink", "spin", "jump", "glide", "skate", "laces", "backflip"]
+  },
+  {
+    "clue": "Zest for life",
+    "words": ["citrus", "kumquat", "lemon", "orange", "grapefruit", "mandarin", "pomelo"]
+  },
+  {
+    "clue": "A sinking feeling",
+    "words": ["submarine", "sonar", "dive", "hatch", "periscope", "ocean", "torpedo", "crew"]
+  },
+  {
+    "clue": "Deep roots",
+    "words": ["vegetables", "carrot", "turnip", "radish", "beet", "parsnip", "potato", "yam"]
+  },
+  {
+    "clue": "Cut to the chase",
+    "words": ["toolbox", "saw", "drill", "chisel", "hammer", "wrench", "pliers", "level", "nail"]
+  },
+  {
+    "clue": "Feeling lucky",
+    "words": ["casino", "cards", "dice", "poker", "roulette", "chips", "dealer", "slot", "wheel"]
+  },
+  {
+    "clue": "The grand finale",
+    "words": ["fireworks", "rocket", "sparkler", "fuse", "bang", "flash", "smoke", "sky", "boom"]
+  },
+  {
+    "clue": "Big city lights",
+    "words": ["capitals", "london", "paris", "tokyo", "cairo", "rome", "seoul", "madrid", "oslo"]
+  },
+  {
+    "clue": "Pass the popcorn",
+    "words": ["genres", "comedy", "horror", "western", "drama", "action", "romance", "crime"]
+  },
+  {
+    "clue": "Little green friends",
+    "words": ["houseplants", "fern", "cactus", "aloe", "orchid", "ivy", "palm", "pothos", "jade"]
+  },
+  {
+    "clue": "Lace up",
+    "words": ["footwear", "sandal", "slipper", "boot", "trainer", "heel", "clog", "flat", "shoe"]
+  },
+  {
+    "clue": "One more scoop",
+    "words": ["icecream", "vanilla", "chocolate", "mint", "coffee", "mango", "lemon", "cone"]
+  },
+  {
+    "clue": "Behind the curtain",
+    "words": ["backstage", "costume", "makeup", "mirror", "prop", "script", "wig", "curtain"]
+  },
+  {
+    "clue": "Well travelled",
+    "words": ["luggage", "suitcase", "backpack", "trunk", "handbag", "duffel", "case", "bag"]
+  },
+  {
+    "clue": "Small wonders",
+    "words": ["babies", "kitten", "puppy", "calf", "foal", "cub", "lamb", "chick", "duckling", "kid"]
+  },
+  {
+    "clue": "Time for tea",
+    "words": ["teatime", "kettle", "teapot", "scone", "jam", "cream", "cup", "sugar", "milk", "cake"]
+  },
+  {
+    "clue": "Wear it well",
+    "words": ["clothing", "shirt", "skirt", "dress", "jacket", "blouse", "jeans", "vest", "coat"]
+  },
+  {
+    "clue": "Where there’s smoke",
+    "words": ["fireplace", "chimney", "logs", "ash", "flame", "grate", "poker", "hearth", "soot"]
+  },
+  {
+    "clue": "Digging up the past",
+    "words": ["archaeology", "ruins", "relic", "bones", "tomb", "dig", "brush", "coins", "tools"]
+  },
+  {
+    "clue": "The scenic route",
+    "words": ["landscape", "meadow", "valley", "river", "hills", "lake", "mountain", "field"]
+  },
+  {
+    "clue": "Hanging by a thread",
+    "words": ["knitting", "yarn", "needles", "wool", "stitch", "scarf", "knit", "purl", "jumper"]
+  },
+  {
+    "clue": "Off to market",
+    "words": ["produce", "apples", "pears", "carrots", "onions", "beans", "peas", "corn", "kale"]
+  },
+  {
+    "clue": "Clear for landing",
+    "words": ["aircraft", "glider", "jet", "balloon", "drone", "plane", "biplane", "airship"]
+  },
+  {
+    "clue": "Do the maths",
+    "words": ["arithmetic", "plus", "minus", "times", "divide", "sum", "total", "product", "add"]
+  },
+  {
+    "clue": "Bring the beat",
+    "words": ["percussion", "drums", "cymbals", "gong", "triangle", "bongo", "bell", "snare"]
+  },
+  {
+    "clue": "Through the lens",
+    "words": ["photography", "portrait", "light", "angle", "colour", "frame", "lens", "film"]
+  },
+  {
+    "clue": "Wild neighbours",
+    "words": ["backyard", "squirrel", "pigeon", "robin", "mouse", "worm", "snail", "ant", "crow"]
+  },
+  {
+    "clue": "No strings attached",
+    "words": ["woodwind", "flute", "oboe", "clarinet", "bassoon", "recorder", "reed", "pipe"]
+  },
+  {
+    "clue": "A good catch",
+    "words": ["fishes", "salmon", "tuna", "cod", "haddock", "sole", "sardine", "herring", "bass"]
+  },
+  {
+    "clue": "Hidden treasure",
+    "words": ["pirates", "chest", "map", "gold", "ship", "island", "patch", "parrot", "hook", "flag"]
+  },
+  {
+    "clue": "Watch this space",
+    "words": ["spaceflight", "rocket", "orbit", "capsule", "crew", "mission", "fuel", "moon"]
+  },
+  {
+    "clue": "Running wild",
+    "words": ["felines", "leopard", "lion", "tiger", "cheetah", "jaguar", "cougar", "ocelot"]
+  },
+  {
+    "clue": "The daily grind",
+    "words": ["office", "desk", "chair", "computer", "meeting", "paper", "phone", "file", "mail"]
+  },
+  {
+    "clue": "What’s the score",
+    "words": ["football", "goal", "keeper", "pitch", "team", "kick", "pass", "tackle", "ball", "net"]
+  },
+  {
+    "clue": "High and dry",
+    "words": ["desert", "cactus", "sand", "oasis", "camel", "dune", "heat", "lizard", "sun", "snake"]
+  },
+  {
+    "clue": "Paint the town",
+    "words": ["reddish", "crimson", "scarlet", "ruby", "cherry", "rose", "wine", "coral", "rust"]
+  },
+  {
+    "clue": "A window seat",
+    "words": ["airplane", "wing", "aisle", "seat", "cabin", "cockpit", "tail", "pilot", "engine"]
+  },
+  {
+    "clue": "Make a splash",
+    "words": ["waterpark", "slide", "pool", "wave", "tube", "raft", "splash", "fountain", "ride"]
+  },
+  {
+    "clue": "Rock the boat",
+    "words": ["vessels", "canoe", "kayak", "yacht", "ferry", "barge", "ship", "dinghy", "galley"]
+  },
+  {
+    "clue": "A way with words",
+    "words": ["poetry", "verse", "rhyme", "stanza", "metre", "rhythm", "line", "poem", "poet", "ode"]
+  },
+  {
+    "clue": "Let’s get physical",
+    "words": ["exercise", "squat", "lunge", "plank", "run", "stretch", "jog", "swim", "walk", "yoga"]
+  },
+  {
+    "clue": "Full of beans",
+    "words": ["legumes", "lentil", "chickpea", "kidney", "pea", "peanut", "bean", "soy", "black"]
+  },
+  {
+    "clue": "Nothing but net",
+    "words": ["basketball", "hoop", "dunk", "pass", "dribble", "shot", "team", "foul", "ball", "net"]
+  },
+  {
+    "clue": "Down on paper",
+    "words": ["stationery", "pencil", "ruler", "pen", "eraser", "paper", "marker", "glue", "pad"]
+  },
+  {
+    "clue": "On the right track",
+    "words": ["athletics", "sprint", "relay", "hurdles", "track", "jump", "race", "baton", "lap"]
+  },
+  {
+    "clue": "Mixed signals",
+    "words": ["traffic", "road", "sign", "lane", "crossing", "junction", "stop", "speed", "cars"]
+  },
+  {
+    "clue": "Getting warmer",
+    "words": ["heating", "boiler", "fire", "stove", "furnace", "heat", "pump", "fuel", "gas", "coal"]
+  },
+  {
+    "clue": "Wish you were here",
+    "words": ["postcard", "stamp", "beach", "photo", "message", "address", "mail", "note", "sea"]
+  },
+  {
+    "clue": "Under lock and key",
+    "words": ["security", "padlock", "alarm", "guard", "safe", "lock", "gate", "key", "code", "bolt"]
+  },
+  {
+    "clue": "What a racket",
+    "words": ["badminton", "shuttlecock", "smash", "serve", "court", "game", "net", "racket"]
+  },
+  {
+    "clue": "Small change",
+    "words": ["payment", "cash", "coins", "bank", "cheque", "pound", "wallet", "purse", "dollar"]
+  },
+  {
+    "clue": "The main event",
+    "words": ["wedding", "bride", "groom", "ring", "vows", "cake", "dress", "veil", "toast", "dance"]
+  },
+  {
+    "clue": "Deep in thought",
+    "words": ["thinking", "dream", "plan", "thought", "notion", "theory", "vision", "belief"]
+  },
+  {
+    "clue": "A fine line",
+    "words": ["drawing", "pencil", "charcoal", "sketch", "pen", "ink", "paper", "line", "pastel"]
+  },
+  {
+    "clue": "Food for thought",
+    "words": ["school", "lunch", "lesson", "books", "desk", "pupil", "class", "bell", "homework"]
+  },
+  {
+    "clue": "Down under",
+    "words": ["australia", "koala", "kangaroo", "wombat", "emu", "dingo", "possum", "quokka"]
+  },
+  {
+    "clue": "Over the rainbow",
+    "words": ["greens", "emerald", "lime", "olive", "sage", "jade", "mint", "moss", "forest", "pine"]
+  },
+  {
+    "clue": "Time to unwind",
+    "words": ["relaxation", "bath", "massage", "sleep", "yoga", "book", "nap", "rest", "walk", "tea"]
+  },
+  {
+    "clue": "Back to the future",
+    "words": ["timetravel", "past", "present", "clock", "machine", "history", "year", "eras"]
+  },
+  {
+    "clue": "Silver lining",
+    "words": ["clouds", "cumulus", "stratus", "storm", "rain", "mist", "sky", "fog", "grey", "white"]
+  },
+  {
+    "clue": "Make it snappy",
+    "words": ["reptiles", "crocodile", "snake", "turtle", "lizard", "gecko", "iguana", "boa"]
+  },
+  {
+    "clue": "Down the rabbit hole",
+    "words": ["wonderland", "alice", "rabbit", "hatter", "queen", "cat", "tea", "cards", "roses"]
+  },
+  {
+    "clue": "Standing ovation",
+    "words": ["operatic", "aria", "tenor", "soprano", "stage", "orchestra", "chorus", "duet"]
+  },
+  {
+    "clue": "Time for a trim",
+    "words": ["barber", "scissors", "razor", "comb", "beard", "chair", "shave", "hair", "mirror"]
+  },
+  {
+    "clue": "Go with the flow",
+    "words": ["rivers", "nile", "amazon", "thames", "seine", "rhine", "congo", "mississippi"]
+  },
+  {
+    "clue": "Bottom of the barrel",
+    "words": ["containers", "jar", "box", "can", "tin", "bottle", "tub", "barrel", "bucket", "crate"]
+  },
+  {
+    "clue": "Pie in the sky",
+    "words": ["pastries", "pie", "tart", "croissant", "strudel", "danish", "puff", "bun", "roll"]
+  },
+  {
+    "clue": "Seeing clearly",
+    "words": ["vision", "lens", "pupil", "iris", "retina", "sight", "eye", "blink", "focus", "light"]
+  },
+  {
+    "clue": "Hold the line",
+    "words": ["telephone", "ring", "call", "dial", "voice", "number", "signal", "mobile", "tone"]
+  },
+  {
+    "clue": "On the cards",
+    "words": ["cardgames", "poker", "bridge", "solitaire", "rummy", "hearts", "whist", "gin"]
+  },
+  {
+    "clue": "Perfect pairs",
+    "words": ["doubles", "twins", "socks", "shoes", "eyes", "ears", "gloves", "mittens", "hands"]
+  },
+  {
+    "clue": "Something to chew on",
+    "words": ["sweets", "toffee", "fudge", "gummy", "candy", "chocolate", "mint", "gum", "jelly"]
+  },
+  {
+    "clue": "The great escape",
+    "words": ["prison", "cell", "bars", "guard", "gate", "lock", "key", "tunnel", "escape", "inmate"]
+  },
+  {
+    "clue": "Open wide",
+    "words": ["dentist", "teeth", "gums", "floss", "brush", "drill", "filling", "crown", "molar"]
+  },
+  {
+    "clue": "Word of mouth",
+    "words": ["languages", "french", "german", "hindi", "arabic", "greek", "dutch", "polish"]
+  },
+  {
+    "clue": "Roll with it",
+    "words": ["sushibar", "rice", "tuna", "salmon", "nori", "wasabi", "ginger", "soy", "seaweed"]
+  },
+  {
+    "clue": "Heart of the matter",
+    "words": ["organs", "liver", "brain", "heart", "lungs", "kidney", "skin", "spleen", "tongue"]
+  },
+  {
+    "clue": "High in the branches",
+    "words": ["treetops", "nest", "birds", "branch", "leaves", "squirrel", "owl", "bark", "crow"]
+  },
+  {
+    "clue": "Chasing rainbows",
+    "words": ["sunlight", "prism", "colour", "spectrum", "rays", "light", "beam", "glow", "dawn"]
+  },
+  {
+    "clue": "Give it a rest",
+    "words": ["bedroom", "pillow", "duvet", "sheet", "bed", "blanket", "lamp", "mattress", "rug"]
+  },
+  {
+    "clue": "Higher learning",
+    "words": ["college", "campus", "course", "degree", "books", "class", "study", "exam", "hall"]
+  },
+  {
+    "clue": "Beyond the grave",
+    "words": ["haunted", "ghost", "spirit", "shadow", "scream", "spooky", "house", "phantom"]
+  },
+  {
+    "clue": "Going underground",
+    "words": ["subway", "train", "tunnel", "platform", "station", "rail", "track", "map", "line"]
+  },
+  {
+    "clue": "Love at first bite",
+    "words": ["vampire", "fangs", "cape", "bat", "blood", "garlic", "coffin", "castle", "mirror"]
+  },
+  {
+    "clue": "Around the campfire",
+    "words": ["storyteller", "tale", "myth", "legend", "fable", "yarn", "plot", "hero", "ending"]
+  },
+  {
+    "clue": "A little support",
+    "words": ["furniture", "chair", "table", "desk", "sofa", "shelf", "bench", "stool", "drawer"]
+  },
+  {
+    "clue": "What’s cooking",
+    "words": ["methods", "boil", "fry", "bake", "roast", "steam", "grill", "poach", "simmer", "stew"]
+  },
+  {
+    "clue": "Little by little",
+    "words": ["miniature", "atom", "speck", "grain", "crumb", "seed", "flea", "mite", "dust", "drop"]
+  },
+  {
+    "clue": "Going postal",
+    "words": ["letters", "alphabet", "vowel", "consonant", "word", "sound", "script", "type"]
+  },
+  {
+    "clue": "Ring of fire",
+    "words": ["volcano", "lava", "magma", "ash", "eruption", "smoke", "rock", "heat", "vent", "cone"]
+  },
+  {
+    "clue": "Below the belt",
+    "words": ["legwear", "jeans", "trousers", "shorts", "skirt", "tights", "socks", "slacks"]
+  },
+  {
+    "clue": "Take the plunge",
+    "words": ["diving", "mask", "fins", "tank", "air", "bubbles", "coral", "depth", "ocean", "water"]
+  },
+  {
+    "clue": "Put it in writing",
+    "words": ["author", "novel", "pen", "draft", "plot", "chapter", "story", "book", "title", "page"]
+  },
+  {
+    "clue": "All ears",
+    "words": ["hearing", "sound", "noise", "ear", "drum", "pitch", "echo", "volume", "music", "tone"]
+  },
+  {
+    "clue": "No place like home",
+    "words": ["building", "roof", "floor", "window", "door", "wall", "stairs", "room", "ceiling"]
+  },
+  {
+    "clue": "In the fast lane",
+    "words": ["racing", "driver", "lap", "track", "car", "speed", "pit", "tyres", "finish", "engine"]
+  },
+  {
+    "clue": "From the heart",
+    "words": ["emotions", "joy", "fear", "anger", "sadness", "love", "surprise", "shame", "hope"]
+  },
+  {
+    "clue": "A star is born",
+    "words": ["constellations", "orion", "leo", "draco", "lyra", "hydra", "phoenix", "aries"]
+  },
+  {
+    "clue": "Fine print",
+    "words": ["typography", "font", "bold", "italic", "serif", "type", "size", "letter", "print"]
+  },
+  {
+    "clue": "Ready for bed",
+    "words": ["sleepwear", "pyjamas", "robe", "socks", "gown", "shorts", "cotton", "silk", "top"]
+  },
+  {
+    "clue": "Stocking up",
+    "words": ["pantry", "rice", "flour", "pasta", "sugar", "salt", "oil", "beans", "bread", "cereal"]
+  },
+  {
+    "clue": "Call of the wild",
+    "words": ["animalnoises", "roar", "bark", "meow", "hiss", "grunt", "quack", "chirp", "neigh"]
+  },
+  {
+    "clue": "Riddle me this",
+    "words": ["puzzles", "sudoku", "jigsaw", "maze", "riddle", "logic", "clue", "answer", "word"]
+  },
+  {
+    "clue": "Over the moon",
+    "words": ["moonphases", "full", "new", "crescent", "gibbous", "waxing", "lunar", "cycle"]
+  },
+  {
+    "clue": "Say cheese",
+    "words": ["cheeses", "cheddar", "brie", "gouda", "feta", "swiss", "parmesan", "edam", "blue"]
+  },
+  {
+    "clue": "Blend right in",
+    "words": ["camouflage", "hide", "disguise", "pattern", "blend", "shade", "cover", "mask"]
+  },
+  {
+    "clue": "Birds of a feather",
+    "words": ["waterbirds", "duck", "goose", "swan", "heron", "pelican", "gull", "stork", "tern"]
+  },
+  {
+    "clue": "Get a grip",
+    "words": ["climbing", "rope", "harness", "cliff", "chalk", "rock", "summit", "belay", "knot"]
+  },
+  {
+    "clue": "Beyond the horizon",
+    "words": ["oceans", "pacific", "atlantic", "indian", "arctic", "southern", "tide", "sea"]
+  },
+  {
+    "clue": "Pull up a chair",
+    "words": ["restaurant", "menu", "waiter", "bill", "table", "tip", "meal", "chef", "dish", "food"]
+  },
+  {
+    "clue": "A light touch",
+    "words": ["lighting", "lamp", "candle", "torch", "bulb", "lantern", "glow", "flame", "light"]
+  },
+  {
+    "clue": "Get the ball rolling",
+    "words": ["ballgames", "cricket", "rugby", "tennis", "golf", "football", "polo", "bowls"]
+  },
+  {
+    "clue": "On a high note",
+    "words": ["singing", "voice", "pitch", "tune", "melody", "choir", "song", "duet", "note", "solo"]
+  },
+  {
+    "clue": "Stuck together",
+    "words": ["adhesives", "glue", "tape", "paste", "resin", "wax", "cement", "epoxy", "gum", "tack"]
+  },
+  {
+    "clue": "A frosty reception",
+    "words": ["arctic", "polar", "ice", "snow", "seal", "walrus", "tundra", "bear", "fox", "glacier"]
+  },
+  {
+    "clue": "Every second counts",
+    "words": ["duration", "minute", "hour", "day", "week", "year", "decade", "century", "second"]
+  },
+  {
+    "clue": "To the point",
+    "words": ["pointed", "knife", "needle", "thorn", "pin", "blade", "scissors", "spear", "nail"]
+  },
+  {
+    "clue": "Raising the bar",
+    "words": ["gymnastics", "vault", "beam", "rings", "floor", "bars", "flip", "balance", "jump"]
+  },
+  {
+    "clue": "By the dozen",
+    "words": ["eggdishes", "fried", "scrambled", "boiled", "poached", "omelette", "yolk"]
+  },
+  {
+    "clue": "Lost in translation",
+    "words": ["greetings", "hello", "bonjour", "hola", "ciao", "aloha", "namaste", "welcome"]
+  },
+  {
+    "clue": "Making a mint",
+    "words": ["banking", "account", "deposit", "cash", "loan", "interest", "savings", "card"]
+  },
+  {
+    "clue": "Stand and deliver",
+    "words": ["classroom", "teacher", "desk", "board", "chair", "pupil", "books", "pen", "chalk"]
+  },
+  {
+    "clue": "A stitch in time",
+    "words": ["firstaid", "bandage", "plaster", "gauze", "tape", "gloves", "cream", "kit", "ice"]
+  },
+  {
+    "clue": "The tide turns",
+    "words": ["coastline", "beach", "bay", "cliff", "shore", "waves", "sand", "tide", "cove", "reef"]
+  },
+  {
+    "clue": "Going all in",
+    "words": ["pokerhand", "pair", "flush", "royal", "cards", "ace", "king", "queen", "jack", "suit"]
+  },
+  {
+    "clue": "Keep in touch",
+    "words": ["messages", "text", "email", "letter", "note", "call", "chat", "phone", "send", "mail"]
+  },
+  {
+    "clue": "What a relief",
+    "words": ["landforms", "hill", "valley", "canyon", "plain", "cliff", "ridge", "dune", "cave"]
+  },
+  {
+    "clue": "A good yarn",
+    "words": ["fabrics", "wool", "silk", "linen", "satin", "denim", "lace", "nylon", "felt", "tweed"]
+  },
+  {
+    "clue": "Down the drain",
+    "words": ["plumbing", "pipe", "tap", "water", "sink", "leak", "valve", "drain", "shower", "bath"]
+  },
+  {
+    "clue": "Big top thrills",
+    "words": ["fairground", "carousel", "rides", "coaster", "wheel", "games", "candy", "fun"]
+  },
+  {
+    "clue": "Out of the box",
+    "words": ["boardgames", "dice", "pieces", "cards", "turn", "move", "rules", "board", "token"]
+  },
+  {
+    "clue": "Ready to wear",
+    "words": ["accessories", "belt", "scarf", "watch", "bag", "tie", "gloves", "hat", "necklace"]
+  },
+  {
+    "clue": "Brave the elements",
+    "words": ["rainwear", "umbrella", "boots", "coat", "hood", "jacket", "cape", "poncho", "hat"]
+  },
+  {
+    "clue": "The finishing touch",
+    "words": ["garnish", "parsley", "basil", "lemon", "mint", "zest", "herbs", "cherry", "slice"]
+  },
+  {
+    "clue": "Easy as pie",
+    "words": ["baking", "flour", "butter", "sugar", "eggs", "yeast", "oven", "dough", "tin", "whisk"]
+  },
+  {
+    "clue": "Hold the front page",
+    "words": ["journalism", "reporter", "news", "story", "editor", "facts", "press", "paper"]
+  },
+  {
+    "clue": "Below the surface",
+    "words": ["underground", "tunnel", "roots", "cave", "soil", "worms", "pipes", "mine", "rock"]
+  },
+  {
+    "clue": "Spin a yarn",
+    "words": ["weaving", "loom", "warp", "weft", "thread", "cloth", "shuttle", "yarn", "pattern"]
+  },
+  {
+    "clue": "Love is in the air",
+    "words": ["valentine", "heart", "rose", "card", "chocolate", "cupid", "arrow", "love", "red"]
+  },
+  {
+    "clue": "Shake it up",
+    "words": ["cocktails", "shaker", "lime", "mint", "straw", "glass", "lemon", "juice", "syrup"]
+  },
+  {
+    "clue": "A change of scene",
+    "words": ["travel", "train", "plane", "ship", "hotel", "trip", "beach", "city", "tour", "flight"]
+  },
+  {
+    "clue": "Head to toe",
+    "words": ["anatomy", "ankle", "wrist", "finger", "elbow", "knee", "hand", "foot", "neck", "chin"]
+  },
+  {
+    "clue": "Rule the waves",
+    "words": ["warships", "frigate", "carrier", "cruiser", "corvette", "patrol", "fleet"]
+  },
+  {
+    "clue": "In the frame",
+    "words": ["artgallery", "painting", "sculpture", "frame", "canvas", "artist", "wall"]
+  },
+  {
+    "clue": "Mind your stops",
+    "words": ["punctuation", "comma", "colon", "dash", "period", "hyphen", "bracket", "dots"]
+  },
+  {
+    "clue": "Twinkle toes",
+    "words": ["ballet", "dancer", "tutu", "shoes", "leap", "spin", "stage", "music", "pose", "barre"]
+  },
+  {
+    "clue": "Put down roots",
+    "words": ["plantparts", "stem", "leaf", "seed", "root", "petal", "bud", "fruit", "bark", "thorn"]
+  },
+  {
+    "clue": "Horsing around",
+    "words": ["horses", "saddle", "hoof", "mane", "tail", "stable", "hay", "rider", "bridle", "trot"]
+  },
+  {
+    "clue": "Don’t look down",
+    "words": ["heights", "tower", "bridge", "cliff", "rooftop", "mountain", "ladder", "peak"]
+  },
+  {
+    "clue": "By the fireside",
+    "words": ["winterwear", "jumper", "scarf", "gloves", "hat", "boots", "fleece", "mittens"]
+  },
+  {
+    "clue": "Take it from the top",
+    "words": ["rehearsal", "script", "cast", "line", "scene", "director", "actor", "cue", "song"]
+  },
+  {
+    "clue": "It’s a wrap",
+    "words": ["presents", "ribbon", "box", "paper", "bow", "gift", "card", "tape", "tag", "surprise"]
+  },
+  {
+    "clue": "Face the music",
+    "words": ["instruments", "piano", "drums", "flute", "guitar", "harp", "trumpet", "cello"]
+  },
+  {
+    "clue": "A world of flavour",
+    "words": ["cuisines", "italian", "french", "indian", "chinese", "mexican", "spanish"]
+  },
+  {
+    "clue": "One for the road",
+    "words": ["roadside", "signs", "petrol", "motel", "diner", "verge", "cafe", "bridge", "shop"]
+  },
+  {
+    "clue": "The missing link",
+    "words": ["chains", "metal", "ring", "link", "lock", "bike", "fence", "necklace", "bracelet"]
+  },
+  {
+    "clue": "In the nick of time",
+    "words": ["rescues", "ambulance", "police", "fire", "engine", "rope", "crew", "help", "boat"]
+  },
+  {
+    "clue": "Piece by piece",
+    "words": ["jigsaws", "corner", "edge", "picture", "pieces", "puzzle", "fit", "box", "border"]
+  }
+]

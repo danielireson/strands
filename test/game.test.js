@@ -2,7 +2,15 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import puzzles from "../public/puzzles.json" with { type: "json" };
 import {
-  adjacent, complete, extendPath, newProgress, nextHint, nextPuzzle, submitWord, useHint, wordAt,
+  adjacent,
+  complete,
+  extendPath,
+  newProgress,
+  nextHint,
+  nextPuzzle,
+  submitWord,
+  useHint,
+  wordAt,
 } from "../public/puzzle.js";
 
 test("selection allows diagonals and a single step back, without wrapping or reusing tiles", () => {
@@ -17,7 +25,9 @@ test("selection allows diagonals and a single step back, without wrapping or reu
 test("the same word ending on a different E does not count", () => {
   const puzzle = puzzles[1];
   const state = newProgress();
-  const correct = puzzle.paths.find((path) => wordAt(puzzle.board, path) === "sandcastle");
+  const correct = puzzle.paths.find(
+    (path) => wordAt(puzzle.board, path) === "sandcastle",
+  );
   const alternate = [...correct.slice(0, -1), 37];
   assert.equal(wordAt(puzzle.board, alternate), "sandcastle");
   assert.match(submitWord(puzzle, state, alternate), /another path/);
@@ -62,6 +72,12 @@ test("the trail is hinted last and solving every path completes the puzzle", () 
 });
 
 test("next puzzle wraps, skips solved boards and never returns the current one", () => {
-  assert.equal(nextPuzzle(3, 4, (index) => index === 0), 1);
-  assert.equal(nextPuzzle(2, 4, (index) => index !== 2), undefined);
+  assert.equal(
+    nextPuzzle(3, 4, (index) => index === 0),
+    1,
+  );
+  assert.equal(
+    nextPuzzle(2, 4, (index) => index !== 2),
+    undefined,
+  );
 });
