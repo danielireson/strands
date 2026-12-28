@@ -2,13 +2,11 @@
 
 A themed word search game with 250 puzzles and offline play.
 
-<img src="docs/screenshot.png" width="320" alt="Into the wild puzzle with three words found, including the golden trail word Woodland">
+![Strands on desktop showing three words found in the Into the wild puzzle](docs/screenshot.png)
 
 ## Motivation
 
-Inspired by [Strands from The New York Times](https://www.nytimes.com/games/strands), this independent version lets you pick any puzzle, play offline and come back to it later.
-
-Tap or drag through neighbouring letters to find words that fit the clue. The golden trail word connects opposite edges of the board. Every letter belongs to exactly one answer. Find three bonus words of four or more letters to earn another hint.
+Inspired by the New York Times's Strands, I built this version so you can choose any puzzle, play offline and pick up where you left off.
 
 ## Technology
 
