@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import themes from "../data/themes.json" with { type: "json" };
+import words from "../data/words.json" with { type: "json" };
 import puzzles from "../public/puzzles.json" with { type: "json" };
 import {
   adjacent,
@@ -50,13 +51,23 @@ test("only the first answer reaches opposite edges", () => {
   }
 });
 
-test("bonus words are unique, lowercase and at least four letters long", () => {
+test("the dictionary contains 50,000 distinct lowercase words in alphabetical order", () => {
+  assert.equal(words.length, 50_000);
+  for (const [index, word] of words.entries()) {
+    assert.match(word, /^[a-z]{4,}$/);
+    if (index > 0) {
+      assert.ok(words[index - 1] < word, `Duplicate or out of order: ${word}`);
+    }
+  }
+});
+
+test("each board has distinct bonus words from the dictionary", () => {
+  const dictionary = new Set(words);
   for (const { clue, bonus } of puzzles) {
     assert.ok(bonus.length > 3, clue);
     assert.equal(new Set(bonus).size, bonus.length, clue);
-    assert.ok(
-      bonus.every((word) => /^[a-z]{4,}$/.test(word)),
-      clue,
-    );
+    for (const word of bonus) {
+      assert.ok(dictionary.has(word), `${clue}: unknown bonus word "${word}"`);
+    }
   }
 });
