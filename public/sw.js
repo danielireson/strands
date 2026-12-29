@@ -1,4 +1,4 @@
-const version = "strands-v2";
+const version = "strands-v1";
 const files = [
   "/",
   "/style.css",
@@ -24,6 +24,7 @@ async function activate() {
 }
 
 self.addEventListener("install", (event) => event.waitUntil(install()));
+
 self.addEventListener("activate", (event) => event.waitUntil(activate()));
 
 self.addEventListener("fetch", (event) => {
@@ -33,6 +34,8 @@ self.addEventListener("fetch", (event) => {
   const path = url.pathname === "/index.html" ? "/" : url.pathname;
   if (!files.includes(path)) return;
   event.respondWith(
-    caches.match(path, { cacheName: version }).then((response) => response || fetch(request)),
+    caches
+      .match(path, { cacheName: version })
+      .then((response) => response || fetch(request)),
   );
 });

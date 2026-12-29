@@ -8,7 +8,12 @@ export const column = (index) => index % COLUMNS;
 export const row = (index) => Math.floor(index / COLUMNS);
 
 export function adjacent(from, to) {
-  return Math.max(Math.abs(column(from) - column(to)), Math.abs(row(from) - row(to))) === 1;
+  return (
+    Math.max(
+      Math.abs(column(from) - column(to)),
+      Math.abs(row(from) - row(to)),
+    ) === 1
+  );
 }
 
 export function wordAt(board, path) {
@@ -16,12 +21,20 @@ export function wordAt(board, path) {
 }
 
 export function newProgress() {
-  return { found: [], bonus: [], energy: HINT_COST, hint: null, used: 0, moves: [] };
+  return {
+    found: [],
+    bonus: [],
+    energy: HINT_COST,
+    hint: null,
+    used: 0,
+    moves: [],
+  };
 }
 
 export function extendPath(path, tile) {
   if (path.at(-2) === tile) return path.slice(0, -1);
-  if (path.includes(tile) || (path.length && !adjacent(path.at(-1), tile))) return path;
+  if (path.includes(tile) || (path.length && !adjacent(path.at(-1), tile)))
+    return path;
   return [...path, tile];
 }
 
@@ -42,7 +55,9 @@ export function capitalise(word) {
 
 export function submitWord(puzzle, state, path) {
   const guess = wordAt(puzzle.board, path);
-  const answer = puzzle.paths.findIndex((route) => wordAt(puzzle.board, route) === guess);
+  const answer = puzzle.paths.findIndex(
+    (route) => wordAt(puzzle.board, route) === guess,
+  );
   if (answer !== -1) {
     // Repeated letters can spell the same word while stealing a neighbouring answer's tile.
     if (puzzle.paths[answer].some((tile, index) => tile !== path[index]))
@@ -55,12 +70,14 @@ export function submitWord(puzzle, state, path) {
   }
 
   if (state.bonus.includes(guess)) return "Already found";
-  if (guess.length < MIN_BONUS_LENGTH) return `Bonus words need ${MIN_BONUS_LENGTH}+ letters`;
+  if (guess.length < MIN_BONUS_LENGTH)
+    return `Bonus words need ${MIN_BONUS_LENGTH}+ letters`;
   if (!puzzle.bonus.includes(guess)) return "Word not recognised";
   state.bonus.push(guess);
   state.energy++;
   return (
-    capitalise(guess) + (state.energy % HINT_COST === 0 ? " · Hint earned!" : " · Bonus word!")
+    capitalise(guess) +
+    (state.energy % HINT_COST === 0 ? " · Hint earned!" : " · Bonus word!")
   );
 }
 
@@ -81,7 +98,8 @@ export function useHint(puzzle, state) {
   if (complete(puzzle, state)) return;
   if (state.hint !== null) return "Start on the tile with the green rim";
   const needed = HINT_COST - state.energy;
-  if (needed > 0) return `Find ${needed} more bonus ${needed === 1 ? "word" : "words"} for a hint`;
+  if (needed > 0)
+    return `Find ${needed} more bonus ${needed === 1 ? "word" : "words"} for a hint`;
   state.energy -= HINT_COST;
   recordHint(state);
   state.hint = nextHint(puzzle, state);

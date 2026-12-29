@@ -42,11 +42,14 @@ let selection = [],
   gesture,
   timeout,
   winTimer;
-const owner = (tile) => state.found.find((index) => puzzle.paths[index].includes(tile));
+const owner = (tile) =>
+  state.found.find((index) => puzzle.paths[index].includes(tile));
 const end = () => selection.at(-1);
 
 function load(index) {
-  document.querySelectorAll("main button").forEach((button) => (button.disabled = false));
+  document
+    .querySelectorAll("main button")
+    .forEach((button) => (button.disabled = false));
   dialog.close();
   clearTimeout(winTimer);
   puzzleIndex = index;
@@ -60,7 +63,8 @@ function load(index) {
   $("#label").textContent = `Puzzle ${index + 1} of ${puzzles.length}`;
   $("#clue").textContent = puzzle.clue;
   tiles.forEach(
-    (tile, tileIndex) => (tile.firstChild.textContent = puzzle.board[tileIndex].toUpperCase()),
+    (tile, tileIndex) =>
+      (tile.firstChild.textContent = puzzle.board[tileIndex].toUpperCase()),
   );
   paint();
 }
@@ -92,16 +96,23 @@ function paint() {
     route.setAttribute(
       "points",
       path
-        .map((tileIndex) => column(tileIndex) * 100 + 50 + "," + (row(tileIndex) * 100 + 50))
+        .map(
+          (tileIndex) =>
+            column(tileIndex) * 100 + 50 + "," + (row(tileIndex) * 100 + 50),
+        )
         .join(" "),
     );
     route.setAttribute(
       "style",
-      "fill:none;stroke:var(--" + color + ");stroke-width:34;stroke-linejoin:round",
+      "fill:none;stroke:var(--" +
+        color +
+        ");stroke-width:34;stroke-linejoin:round",
     );
     routes.append(route);
   }
-  state.found.forEach((index) => drawPath(puzzle.paths[index], index === 0 ? "gold" : "mint"));
+  state.found.forEach((index) =>
+    drawPath(puzzle.paths[index], index === 0 ? "gold" : "mint"),
+  );
   if (active) drawPath(selection, "green");
   $("#entry").hidden = !active;
   $("#entry").textContent = wordAt(puzzle.board, selection).toUpperCase();
@@ -200,7 +211,8 @@ grid.onpointerdown = (event) => {
 };
 
 grid.onpointermove = (event) => {
-  if (gesture?.id !== event.pointerId || owner(gesture.start) !== undefined) return;
+  if (gesture?.id !== event.pointerId || owner(gesture.start) !== undefined)
+    return;
   const tileIndex = hit(event, true);
   if (tileIndex < 0 || tileIndex === end()) return;
   const before = selection.length;
@@ -234,7 +246,12 @@ document.onkeydown = (event) => {
     selection.pop();
     paint();
   }
-  if (event.key === "Enter" && selection.length && !event.target.closest("button")) submit();
+  if (
+    event.key === "Enter" &&
+    selection.length &&
+    !event.target.closest("button")
+  )
+    submit();
 };
 
 function modal(title, html) {
@@ -299,7 +316,9 @@ $("#words").onclick = () => {
     (index) =>
       `<span class="chip ${index === 0 ? "gold" : ""}">${capitalise(answers[index])}</span>`,
   );
-  const extras = state.bonus.map((word) => `<span class="chip bonus">${capitalise(word)}</span>`);
+  const extras = state.bonus.map(
+    (word) => `<span class="chip bonus">${capitalise(word)}</span>`,
+  );
   modal(
     "My words",
     `
@@ -311,7 +330,8 @@ $("#words").onclick = () => {
   );
 };
 
-const solved = (index) => complete(puzzles[index], progress(index, puzzles[index]));
+const solved = (index) =>
+  complete(puzzles[index], progress(index, puzzles[index]));
 $("#switch").onclick = () => {
   if (!puzzle) return;
   const next = nextPuzzle(puzzleIndex, puzzles.length, solved);
@@ -334,11 +354,13 @@ $("#switch").onclick = () => {
       "aria-label",
       `Puzzle ${index + 1}, ${item.clue}${done ? ", complete" : ""}`,
     );
-    button.onclick = () => (index === puzzleIndex ? dialog.close() : load(index));
+    button.onclick = () =>
+      index === puzzleIndex ? dialog.close() : load(index);
     list.append(button);
   });
   const current = list.querySelector("[aria-current]");
-  list.scrollTop = current.offsetTop - (list.clientHeight - current.offsetHeight) / 2;
+  list.scrollTop =
+    current.offsetTop - (list.clientHeight - current.offsetHeight) / 2;
   if ($("#next")) $("#next").onclick = () => load(next);
 };
 
@@ -386,7 +408,10 @@ function results() {
   if ($("#next")) $("#next").onclick = () => load(next);
 }
 
-document.querySelectorAll("main button").forEach((button) => (button.disabled = true));
+document
+  .querySelectorAll("main button")
+  .forEach((button) => (button.disabled = true));
+
 fetch("puzzles.json")
   .then((response) => {
     if (!response.ok) throw new Error(response.statusText);
@@ -400,4 +425,6 @@ fetch("puzzles.json")
     $("#clue").textContent = "Unable to load";
     $("#progress").textContent = "Reconnect and refresh to play.";
   });
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+if ("serviceWorker" in navigator)
+  navigator.serviceWorker.register("sw.js").catch(() => {});

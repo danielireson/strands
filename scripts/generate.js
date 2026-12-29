@@ -189,4 +189,5 @@ function main() {
   writeFileSync(new URL("../public/puzzles.json", import.meta.url), json);
   console.log(`Generated ${puzzles.length} puzzles.`);
 }
+
 main();

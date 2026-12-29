@@ -28,15 +28,19 @@ export function lastPuzzle(count) {
 }
 
 function valid(state, puzzle) {
-  const isAnswer = (index) => Number.isInteger(index) && index >= 0 && index < puzzle.paths.length;
+  const isAnswer = (index) =>
+    Number.isInteger(index) && index >= 0 && index < puzzle.paths.length;
   return (
     Array.isArray(state?.found) &&
     state.found.every(isAnswer) &&
     new Set(state.found).size === state.found.length &&
-    (state.hint === null || (isAnswer(state.hint) && !state.found.includes(state.hint))) &&
+    (state.hint === null ||
+      (isAnswer(state.hint) && !state.found.includes(state.hint))) &&
     Array.isArray(state.bonus) &&
     // Keep earned credit when a later dictionary drops a bonus word.
-    state.bonus.every((word) => typeof word === "string" && /^[a-z]{4,48}$/.test(word)) &&
+    state.bonus.every(
+      (word) => typeof word === "string" && /^[a-z]{4,48}$/.test(word),
+    ) &&
     Array.isArray(state.moves) &&
     state.moves.every((move) => ["🟨", "🟩", "💡"].includes(move)) &&
     Number.isSafeInteger(state.energy) &&
