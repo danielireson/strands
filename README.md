@@ -42,7 +42,7 @@ Give each puzzle a unique clue and at least five distinct lowercase words totall
 npm run generate
 ```
 
-The generator draws a continuous path through the 6 × 8 board and divides it into words. It favours compact groups of letters and keeps layouts where only the trail word reaches opposite edges. It then searches the board for bonus words.
+The generator draws a continuous path through the 6 × 8 board and divides it into words. It favours compact groups of letters and keeps layouts where only the trail word reaches opposite edges. It then searches the board for bonus words from [data/words.json](data/words.json).
 
 Append new puzzles at the end to preserve existing puzzle numbers and layouts. Commit the updated `public/puzzles.json` alongside the themes.
 

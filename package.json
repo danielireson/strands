@@ -9,7 +9,6 @@
     "generate": "node scripts/generate.js"
   },
   "devDependencies": {
-    "an-array-of-english-words": "2.0.0",
     "random-js": "2.1.0",
     "serve": "14.2.8"
   }

@@ -35,7 +35,8 @@ function valid(state, puzzle) {
     new Set(state.found).size === state.found.length &&
     (state.hint === null || (isAnswer(state.hint) && !state.found.includes(state.hint))) &&
     Array.isArray(state.bonus) &&
-    state.bonus.every((word) => puzzle.bonus.includes(word)) &&
+    // Keep earned credit when a later dictionary drops a bonus word.
+    state.bonus.every((word) => typeof word === "string" && /^[a-z]{4,48}$/.test(word)) &&
     Array.isArray(state.moves) &&
     state.moves.every((move) => ["🟨", "🟩", "💡"].includes(move)) &&
     Number.isSafeInteger(state.energy) &&

@@ -1,4 +1,4 @@
-const version = "strands-v1";
+const version = "strands-v2";
 const files = [
   "/",
   "/style.css",

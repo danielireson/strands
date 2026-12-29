@@ -3,7 +3,7 @@
 import { writeFileSync } from "node:fs";
 import { MersenneTwister19937 } from "random-js";
 import themes from "../data/themes.json" with { type: "json" };
-import words from "an-array-of-english-words/index.json" with { type: "json" };
+import words from "../data/words.json" with { type: "json" };
 import {
   COLUMNS,
   ROWS,
