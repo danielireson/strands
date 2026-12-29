@@ -6,11 +6,11 @@ A themed word search game with 250 puzzles and offline play.
 
 ## Motivation
 
-Inspired by the New York Times's Strands, I built this version so you can choose any puzzle, play offline and pick up where you left off.
+I wanted a version of the New York Times's Strands game that I could play offline and at my own pace.
 
 ## Technology
 
-Vanilla JavaScript, HTML, CSS and SVG. Progress is saved in local storage and a service worker caches the game for offline play.
+Vanilla JavaScript, HTML, CSS and SVG. Local storage and a service worker for offline play.
 
 ## Development
 
@@ -32,7 +32,16 @@ Append an object to the array in [data/themes.json](data/themes.json). Here's th
 ```json
 {
   "clue": "Into the wild",
-  "words": ["woodland", "badger", "rabbit", "squirrel", "deer", "fox", "mouse", "hedgehog"]
+  "words": [
+    "woodland",
+    "badger",
+    "rabbit",
+    "squirrel",
+    "deer",
+    "fox",
+    "mouse",
+    "hedgehog"
+  ]
 }
 ```
 
